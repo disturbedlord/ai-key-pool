@@ -1,0 +1,35 @@
+{
+  "name": "ai-key-pool",
+  "version": "1.0.1",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "description": "A resilient failover system for LLM APIs that automatically rotates API keys, switches models, and falls back across providers like OpenAI, Gemini, and OpenRouter to prevent request failures from rate limits or outages.",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test",
+    "start": "node index.ts"
+  },
+  "keywords": [],
+  "author": "Avinash Kumar",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.9.0",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/repo-name.git"
+  }
+}
