@@ -13,7 +13,7 @@ export interface Hooks {
 export interface ProviderConfig {
   name: string;
   keys: string[];
-  models?: string[];
+  models: string[];
 }
 
 export interface KeyPoolConfig {
